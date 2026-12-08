@@ -1,31 +1,24 @@
-# Python virtual environment
+# Virtual environments
 .venv/
 venv/
 env/
 
-# Python cache files
+# Python build & cache artifacts
 __pycache__/
 *.py[cod]
 *$py.class
-
-# Pytest cache
 .pytest_cache/
-
-# Package build / install metadata
 *.egg-info/
 build/
 dist/
 
-# Local data files
+# Raw and generated datasets / outputs (root-level only)
 *.mat
-*.csv
-*.xlsx
-*.xls
-
-# Generated results and figures
-results/
-example_outputs/
-figures/
+*.parquet
+/data/
+/outputs/
+/results/
+/figures/
 
 # Model checkpoints
 *.pt
@@ -33,12 +26,8 @@ figures/
 *.pkl
 *.joblib
 
-# Jupyter notebook checkpoints
+# Notebooks & IDE / OS files
 .ipynb_checkpoints/
-
-# Operating system files
 .DS_Store
 Thumbs.db
-
-# VS Code local settings
 .vscode/

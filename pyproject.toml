@@ -4,12 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hbpinn-battery"
-version = "0.1.0"
-description = "Hybrid physics-informed Li-ion battery prognosis package"
+version = "0.2.0"
+description = "Hybrid Bayesian Physics-Informed Neural Networks for Li-ion Battery Prognosis"
 readme = "README.md"
 requires-python = ">=3.10"
 authors = [
-    { name = "Ruiqi Hu"}
+    { name = "Ruiqi Hu" }
 ]
 
 dependencies = [
@@ -17,13 +17,19 @@ dependencies = [
     "pandas>=1.5",
     "scipy>=1.10",
     "matplotlib>=3.7",
-    "scikit-learn>=1.2"
+    "scikit-learn>=1.2",
 ]
 
 [project.optional-dependencies]
-dev = [
-    "pytest>=7.0"
+torch = [
+    "torch>=2.2",
 ]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.scripts]
+hbpinn-clean-nasa = "hbpinn_battery.data.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
